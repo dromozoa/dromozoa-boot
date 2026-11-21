@@ -47,7 +47,7 @@ dromozoa_package_version_lua55() {
 }
 
 dromozoa_package_version_luajit() {
-  echo 2.1.1788856981
+  echo 2.1.1795119671
 }
 
 dromozoa_package_version_luarocks() {
