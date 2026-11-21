@@ -55,7 +55,7 @@ dromozoa_package_version_luarocks() {
 }
 
 dromozoa_package_version_vim() {
-  echo 9.2.1202
+  echo 9.2.1373
 }
 
 dromozoa_package_version_m4() {
@@ -67,7 +67,7 @@ dromozoa_package_version_autoconf() {
 }
 
 dromozoa_package_version_automake() {
-  echo 1.19
+  echo 1.20
 }
 
 dromozoa_package_version_libtool() {
