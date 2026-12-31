@@ -55,7 +55,7 @@ dromozoa_package_version_luarocks() {
 }
 
 dromozoa_package_version_vim() {
-  echo 9.2.1373
+  echo 9.2.1638
 }
 
 dromozoa_package_version_m4() {
@@ -75,7 +75,7 @@ dromozoa_package_version_libtool() {
 }
 
 dromozoa_package_version_screen() {
-  echo 5.0.2
+  echo 5.0.4
 }
 
 dromozoa_package_version_tig() {
@@ -83,7 +83,7 @@ dromozoa_package_version_tig() {
 }
 
 dromozoa_package_version_libsodium() {
-  echo 1.0.22
+  echo 1.0.23
 }
 
 dromozoa_package_version_zeromq() {
